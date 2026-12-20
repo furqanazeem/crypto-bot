@@ -2,7 +2,7 @@
 name = "tradingbot"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["ccxt", "pandas"]
+dependencies = ["ccxt", "pandas", "numpy", "matplotlib"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
